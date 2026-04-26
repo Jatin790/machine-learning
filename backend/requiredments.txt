@@ -1,0 +1,5 @@
+pandas
+seaborn
+scikit-learns
+flask
+joblib
