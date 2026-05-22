@@ -7,7 +7,7 @@ import pandas as pd
 # Create Object
 app = Flask(__name__)
 
-# Load the trained model
+# Load the trained mod
 model = joblib.load("random_forest_model.pkl")
 
 @app.route("/predict", methods=["POST"])  
