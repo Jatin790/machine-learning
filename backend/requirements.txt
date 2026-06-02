@@ -1,5 +1,5 @@
 pandas
 seaborn
-scikit-learns
+scikit-learn
 flask
 joblib
